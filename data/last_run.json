@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "backfill": false,
   "sources": {
     "news": {
@@ -27,8 +27,8 @@
       "added": 0
     },
     "openalex": {
-      "found": 104,
-      "added": 2
+      "found": 105,
+      "added": 0
     },
     "crossref": {
       "found": 7,
@@ -36,22 +36,22 @@
     }
   },
   "stats": {
-    "bing_raw": 119,
+    "bing_raw": 140,
     "bing_sample": [
-      "இலங்கை தமிழ் கல்வெட்டு -> Virginia Mason Franciscan Health Employee Connection | https://www.vmfh.org/resources/virginia-mason-franciscan-health-employ",
-      "யாழ்ப்பாணம் தொல்லியல் -> Cribs- all sides with rails or solid sides? - What to Expect | https://community.whattoexpect.com/forums/june-2016-babies/topic/cribs",
-      "இலங்கை நடுகல் -> Learner: About KP Learn - Kaiser Permanente | https://learn.kp.org/Learner.html",
+      "இலங்கை தமிழ் கல்வெட்டு -> Massive OSRS-related word list for Skribbl.io : r/2007scape - Reddit | https://www.reddit.com/r/2007scape/comments/edrf92/massive_osrsrelated",
+      "யாழ்ப்பாணம் தொல்லியல் -> Microsoft - Official Home Page | https://www.microsoft.com/en-us/",
+      "இலங்கை நடுகல் -> Clang C Language Family Frontend for LLVM | https://clang.llvm.org/",
       "இலங்கை பாறை ஓவியம் -> Microsoft - Official Home Page | https://www.microsoft.com/en-us/",
-      "ஈழம் தொல்லியல் பிராமி -> The NHS and especially GPs are useless : r/nhs - Reddit | https://www.reddit.com/r/nhs/comments/kmdn7y/the_nhs_and_especially_gp",
+      "ஈழம் தொல்லியல் பிராமி -> Microsoft - Official Home Page | https://www.microsoft.com/en-us/",
       "Sri Lanka Tamil inscription -> SRI | https://www.sri.com/",
       "Sri Lanka Tamil Brahmi -> SRI | https://www.sri.com/",
       "Jaffna archaeology -> Jaffna - Wikipedia | https://en.m.wikipedia.org/wiki/Jaffna",
-      "Vanni archaeology Tamil -> Send Money, Pay Online or Set Up a Merchant Account - PayPal | https://www.paypal.com/",
-      "Trincomalee Tamil inscription -> Trincomalee - Wikipedia | https://en.wikipedia.org/wiki/Trincomalee",
+      "Vanni archaeology Tamil -> Online-Stopwatch | https://www.online-stopwatch.com/",
+      "Trincomalee Tamil inscription -> Gnosia | Anime-Planet Forum | https://www.anime-planet.com/forum/threads/gnosia.359747/",
       "Sri Lanka hero stone -> SRI | https://www.sri.com/",
       "Sri Lanka rock art cave painting -> SRI | https://www.sri.com/"
     ],
-    "openalex_raw": 749
+    "openalex_raw": 751
   },
   "errors": [
     "ddg 202 இலங்கை தமிழ் கல்வெட்டு",
