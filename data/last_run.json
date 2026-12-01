@@ -1,10 +1,10 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "backfill": false,
   "sources": {
     "news": {
-      "found": 0,
-      "added": 0
+      "found": 2,
+      "added": 2
     },
     "web": {
       "found": 0,
@@ -15,7 +15,7 @@
       "added": 0
     },
     "wikipedia": {
-      "found": 47,
+      "found": 48,
       "added": 0
     },
     "ezhuna": {
@@ -36,18 +36,18 @@
     }
   },
   "stats": {
-    "bing_raw": 140,
+    "bing_raw": 136,
     "bing_sample": [
-      "இலங்கை தமிழ் கல்வெட்டு -> Book flights with confidence | Google Flights | https://www.google.com/flights/",
-      "யாழ்ப்பாணம் தொல்லியல் -> Microsoft - Official Home Page | https://www.microsoft.com/en-us/",
-      "இலங்கை நடுகல் -> Video Bokep Natal - xHamster | https://id.xhamster.com/categories/xmas",
-      "இலங்கை பாறை ஓவியம் -> Today's selection - XNXX.COM | https://www.xnxx.com/todays-selection/",
-      "ஈழம் தொல்லியல் பிராமி -> Groove Rule | PING | https://ping.com/en-us/legal/groove-rule",
+      "இலங்கை தமிழ் கல்வெட்டு -> Google | https://www.google.com/",
+      "யாழ்ப்பாணம் தொல்லியல் -> Peackock added (yay!) but keeps saying credentials invalid | https://www.reddit.com/r/PlayOn/comments/i75f3c/peackock_added_yay_but",
+      "இலங்கை நடுகல் -> Rankings - USTA | https://www.usta.com/en/home/play/rankings.html",
+      "இலங்கை பாறை ஓவியம் -> Chrome Web Browser - Google Chrome | https://www.google.com/chrome/index.html",
+      "ஈழம் தொல்லியல் பிராமி -> Live Feed | City of Reeds Spring | https://www.reedsspringmo.gov/live-feed/",
       "Sri Lanka Tamil inscription -> SRI | https://www.sri.com/",
       "Sri Lanka Tamil Brahmi -> SRI | https://www.sri.com/",
-      "Jaffna archaeology -> Jaffna - Wikipedia | https://en.m.wikipedia.org/wiki/Jaffna",
-      "Vanni archaeology Tamil -> Tulsi Delight Tea - Mountain Rose Herbs | https://mountainroseherbs.com/tulsi-delight-tea",
-      "Trincomalee Tamil inscription -> Microsoft - Official Home Page | https://www.microsoft.com/en-us/",
+      "Jaffna archaeology -> Audience Report: FIFA Women's World Cup Australia & New Zealand 2023™ | https://inside.fifa.com/tournament-organisation/audience-reports/austr",
+      "Vanni archaeology Tamil -> myUTSA | UTSA | University of Texas at San Antonio | http://my.utsa.edu/",
+      "Trincomalee Tamil inscription -> Trincomalee - Wikipedia | https://en.wikipedia.org/wiki/Trincomalee",
       "Sri Lanka hero stone -> SRI | https://www.sri.com/",
       "Sri Lanka rock art cave painting -> SRI | https://www.sri.com/"
     ],
