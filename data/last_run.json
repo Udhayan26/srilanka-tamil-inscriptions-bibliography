@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-04",
   "backfill": false,
   "sources": {
     "news": {
-      "found": 2,
-      "added": 1
+      "found": 1,
+      "added": 0
     },
     "web": {
-      "found": 1,
+      "found": 0,
       "added": 0
     },
     "ddg": {
@@ -15,7 +15,7 @@
       "added": 0
     },
     "wikipedia": {
-      "found": 48,
+      "found": 47,
       "added": 0
     },
     "ezhuna": {
@@ -23,51 +23,51 @@
       "added": 0
     },
     "noolaham": {
-      "found": 25,
-      "added": 0
+      "found": 26,
+      "added": 1
     },
     "openalex": {
       "found": 105,
       "added": 0
     },
     "crossref": {
-      "found": 8,
+      "found": 7,
       "added": 0
     }
   },
   "stats": {
-    "bing_raw": 131,
+    "bing_raw": 137,
     "bing_sample": [
-      "இலங்கை தமிழ் கல்வெட்டு -> Health Insurance Options for Illinois College Students | https://connect.bcbsil.com/getting-health-insurance/b/weblog/posts/hea",
-      "யாழ்ப்பாணம் தொல்லியல் -> JKO Flagged for suspicious activity : r/army - Reddit | https://www.reddit.com/r/army/comments/fmy8ms/jko_flagged_for_suspicio",
-      "இலங்கை நடுகல் -> Google Docs | https://docs.google.com/",
-      "இலங்கை பாறை ஓவியம் -> www.thetamalekitchen.com | https://www.thetamalekitchen.com/?lightbox=i2koo",
-      "ஈழம் தொல்லியல் பிராமி -> Netflix - Official Site | https://www.netflix.com",
+      "இலங்கை தமிழ் கல்வெட்டு -> Nordstrom Rack: Shop Clothes, Shoes, Jewelry, Beauty and Home | https://www.nordstromrack.com/",
+      "யாழ்ப்பாணம் தொல்லியல் -> Buy Padres Season Tickets | San Diego Padres - MLB.com | https://www.mlb.com/padres/tickets/season-tickets",
+      "இலங்கை நடுகல் -> Jensen Huang recovers billions after returning to Nvidia leadership | https://thehill.com/business/6238473-nvidia-stock-surges-jensen-huang/",
+      "இலங்கை பாறை ஓவியம் -> Chris Booher - Salesperson at UniFirst Corporation | LinkedIn | https://www.linkedin.com/in/chris-booher-740612b3",
+      "ஈழம் தொல்லியல் பிராமி -> How to get help in Windows - Microsoft Support | https://support.microsoft.com/en-us/windows/how-to-get-help-in-windows",
       "Sri Lanka Tamil inscription -> SRI | https://www.sri.com/",
       "Sri Lanka Tamil Brahmi -> SRI | https://www.sri.com/",
-      "Jaffna archaeology -> Jaffna - Wikipedia | https://en.m.wikipedia.org/wiki/Jaffna",
+      "Jaffna archaeology -> Jaffna - Wikipedia | https://en.wikipedia.org/wiki/Jaffna",
       "Vanni archaeology Tamil -> Vanni Eyewear - Made in Italy, for sure from 1987 | https://www.vanniocchiali.com/",
       "Trincomalee Tamil inscription -> Trincomalee - Wikipedia | https://en.wikipedia.org/wiki/Trincomalee",
       "Sri Lanka hero stone -> SRI | https://www.sri.com/",
       "Sri Lanka rock art cave painting -> SRI | https://www.sri.com/"
     ],
-    "openalex_raw": 757
+    "openalex_raw": 758
   },
   "errors": [
-    "ddg ConnectionError",
-    "ddg ConnectTimeout",
-    "ddg ConnectTimeout",
-    "ddg ConnectTimeout",
-    "ddg ConnectTimeout",
-    "ddg ConnectTimeout",
-    "ddg ConnectTimeout",
-    "ddg ConnectTimeout",
-    "ddg ConnectTimeout",
-    "ddg ConnectTimeout",
-    "ddg ConnectTimeout",
-    "ddg ConnectTimeout",
-    "ddg ConnectTimeout",
-    "ddg ConnectTimeout",
+    "ddg 202 இலங்கை தமிழ் கல்வெட்டு",
+    "ddg 202 யாழ்ப்பாணம் தொல்லியல்",
+    "ddg 202 இலங்கை நடுகல்",
+    "ddg 202 இலங்கை பாறை ஓவியம்",
+    "ddg 202 ஈழம் தொல்லியல் பிராமி",
+    "ddg 202 Sri Lanka Tamil inscription",
+    "ddg 202 Sri Lanka Tamil Brahmi",
+    "ddg 202 Jaffna archaeology",
+    "ddg 202 Vanni archaeology Tamil",
+    "ddg 202 Trincomalee Tamil inscription",
+    "ddg 202 Sri Lanka hero stone",
+    "ddg 202 Sri Lanka rock art cave painting",
+    "ddg 202 Kantarodai archaeology",
+    "ddg 202 Tamil coins Sri Lanka archaeology",
     "ConnectTimeout https://www.ezhunaonline.com/wp-json/wp/v2/posts?per_page=100&_embed=author&search=%E0%AE%95%E0%AE%B2%E0%AF%8D%E0%AE%B5%E0%AF%86%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%A",
     "ConnectTimeout https://www.ezhunaonline.com/wp-json/wp/v2/posts?per_page=100&_embed=author&search=%E0%AE%95%E0%AE%B2%E0%AF%8D%E0%AE%B5%E0%AF%86%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%A",
     "ConnectTimeout https://www.ezhunaonline.com/wp-json/wp/v2/posts?per_page=100&_embed=author&search=%E0%AE%95%E0%AE%B2%E0%AF%8D%E0%AE%B5%E0%AF%86%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%A",
