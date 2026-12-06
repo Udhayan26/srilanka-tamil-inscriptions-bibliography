@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "backfill": false,
   "sources": {
     "news": {
       "found": 1,
-      "added": 1
+      "added": 0
     },
     "web": {
       "found": 1,
@@ -15,7 +15,7 @@
       "added": 0
     },
     "wikipedia": {
-      "found": 49,
+      "found": 48,
       "added": 0
     },
     "ezhuna": {
@@ -28,7 +28,7 @@
     },
     "openalex": {
       "found": 107,
-      "added": 1
+      "added": 0
     },
     "crossref": {
       "found": 7,
@@ -36,20 +36,20 @@
     }
   },
   "stats": {
-    "bing_raw": 131,
+    "bing_raw": 141,
     "bing_sample": [
-      "இலங்கை தமிழ் கல்வெட்டு -> Velmarch - Bonds Defiled — Corruption, Fetish, NTR Game | https://www.patreon.com/cw/BondsDefiled",
-      "யாழ்ப்பாணம் தொல்லியல் -> Instagram | https://www.instagram.com/",
-      "இலங்கை நடுகல் -> Microsoft - Official Home Page | https://www.microsoft.com/en-us/",
-      "இலங்கை பாறை ஓவியம் -> New York (NY) Lottery - Winning Numbers & Results | https://www.lotteryusa.com/new-york/",
-      "ஈழம் தொல்லியல் பிராமி -> Minnesota Golden Gophers - Wikipedia | https://en.wikipedia.org/wiki/Minnesota_Golden_Gophers",
-      "Sri Lanka Tamil inscription -> SRI | https://www.sri.com/",
-      "Sri Lanka Tamil Brahmi -> SRI | https://www.sri.com/",
-      "Jaffna archaeology -> Jaffna - Wikipedia | https://en.wikipedia.org/wiki/Jaffna",
-      "Vanni archaeology Tamil -> Luxury Wedding Planner in Chicago & North Shore | BWEDDINGS | https://bweddingsplanner.com/",
+      "இலங்கை தமிழ் கல்வெட்டு -> Microsoft - Official Home Page | https://www.microsoft.com/en-us/",
+      "யாழ்ப்பாணம் தொல்லியல் -> Log into Facebook | Facebook | https://www.facebook.com/login.php",
+      "இலங்கை நடுகல் -> Verywell Mind - Know More. Live Brighter. | https://www.verywellmind.com/",
+      "இலங்கை பாறை ஓவியம் -> Microsoft - Official Home Page | https://www.microsoft.com/en-us/",
+      "ஈழம் தொல்லியல் பிராமி -> 10 Best Las Vegas Hotels, United States (From $39) - Booking.com | https://www.booking.com/city/us/las-vegas.html",
+      "Sri Lanka Tamil inscription -> Frequently Asked Questions | https://primarycare.tuftsmedicalcenter.org/portal/help/frequently-aske",
+      "Sri Lanka Tamil Brahmi -> Twitter and p*hub sites won't properly load on my PC, notebook ... - R | https://www.reddit.com/r/techsupport/comments/c3c0lb/twitter_and_phub_",
+      "Jaffna archaeology -> Jaffna - Wikipedia | https://en.m.wikipedia.org/wiki/Jaffna",
+      "Vanni archaeology Tamil -> Microsoft - Official Home Page | https://www.microsoft.com/en-us/",
       "Trincomalee Tamil inscription -> Trincomalee - Wikipedia | https://en.wikipedia.org/wiki/Trincomalee",
-      "Sri Lanka hero stone -> SRI | https://www.sri.com/",
-      "Sri Lanka rock art cave painting -> SRI | https://www.sri.com/"
+      "Sri Lanka hero stone -> Wikipedia | https://www.wikipedia.org/",
+      "Sri Lanka rock art cave painting -> Top 100 Construction Companies in USA by Revenue (2026) | https://www.constructionplacements.com/construction-companies-in-the-u"
     ],
     "openalex_raw": 761
   },
