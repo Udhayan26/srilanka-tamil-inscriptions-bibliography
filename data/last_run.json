@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "backfill": false,
   "sources": {
     "news": {
@@ -7,7 +7,7 @@
       "added": 0
     },
     "web": {
-      "found": 0,
+      "found": 1,
       "added": 0
     },
     "ddg": {
@@ -27,8 +27,8 @@
       "added": 0
     },
     "openalex": {
-      "found": 112,
-      "added": 3
+      "found": 113,
+      "added": 0
     },
     "crossref": {
       "found": 7,
@@ -36,22 +36,22 @@
     }
   },
   "stats": {
-    "bing_raw": 122,
+    "bing_raw": 137,
     "bing_sample": [
-      "இலங்கை தமிழ் கல்வெட்டு -> Jomashop.com: Online Shopping for Watches, Handbags, Sunglasses ... | https://www.jomashop.com/",
-      "யாழ்ப்பாணம் தொல்லியல் -> Microsoft OneDrive | https://onedrive.live.com/login/de-de/",
-      "இலங்கை நடுகல் -> Microsoft - Official Home Page | https://www.microsoft.com/en-us/",
-      "இலங்கை பாறை ஓவியம் -> Carter Kuchenbuch - Football - Boise State University Athletics | https://broncosports.com/sports/football/roster/carter-kuchenbuch/1431",
-      "ஈழம் தொல்லியல் பிராமி -> Currency Converter - Currency Exchange | Xe | https://www.xe.com/currencyconverter/",
+      "இலங்கை தமிழ் கல்வெட்டு -> Premier League Fixtures, Results & Live Matches on TV Season 2026/27 | https://www.premierleague.com/en/matches",
+      "யாழ்ப்பாணம் தொல்லியல் -> Mugs: Insulated Travel Mugs, Cups & Bottles | YETI | https://www.yeti.com/drinkware/coffee-tea/mugs",
+      "இலங்கை நடுகல் -> It probably doesn't matter but...ATC alpine vs. reverso? | https://www.mountainproject.com/forum/topic/121196410/it-probably-does",
+      "இலங்கை பாறை ஓவியம் -> Microsoft - Official Home Page | https://www.microsoft.com/en-us/",
+      "ஈழம் தொல்லியல் பிராமி -> How to reset Fire tablet - About Amazon | https://www.aboutamazon.com/news/devices/reset-fire-tablet",
       "Sri Lanka Tamil inscription -> SRI | https://www.sri.com/",
       "Sri Lanka Tamil Brahmi -> SRI | https://www.sri.com/",
-      "Jaffna archaeology -> Jaffna - Wikipedia | https://en.wikipedia.org/wiki/Jaffna",
-      "Vanni archaeology Tamil -> Vanni Eyewear - Made in Italy, for sure from 1987 | https://www.vanniocchiali.com/",
+      "Jaffna archaeology -> Microsoft - Official Home Page | https://www.microsoft.com/en-us/",
+      "Vanni archaeology Tamil -> Solis Winery – At Vanni Estate Vineyard | https://www.soliswinery.com/",
       "Trincomalee Tamil inscription -> Trincomalee - Wikipedia | https://en.m.wikipedia.org/wiki/Trincomalee",
       "Sri Lanka hero stone -> SRI | https://www.sri.com/",
       "Sri Lanka rock art cave painting -> SRI | https://www.sri.com/"
     ],
-    "openalex_raw": 769
+    "openalex_raw": 770
   },
   "errors": [
     "ddg 202 இலங்கை தமிழ் கல்வெட்டு",
