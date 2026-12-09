@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "backfill": false,
   "sources": {
     "news": {
@@ -7,7 +7,7 @@
       "added": 0
     },
     "web": {
-      "found": 1,
+      "found": 0,
       "added": 0
     },
     "ddg": {
@@ -15,7 +15,7 @@
       "added": 0
     },
     "wikipedia": {
-      "found": 48,
+      "found": 49,
       "added": 0
     },
     "ezhuna": {
@@ -27,8 +27,8 @@
       "added": 0
     },
     "openalex": {
-      "found": 113,
-      "added": 0
+      "found": 115,
+      "added": 2
     },
     "crossref": {
       "found": 7,
@@ -36,22 +36,22 @@
     }
   },
   "stats": {
-    "bing_raw": 137,
+    "bing_raw": 132,
     "bing_sample": [
-      "இலங்கை தமிழ் கல்வெட்டு -> Premier League Fixtures, Results & Live Matches on TV Season 2026/27 | https://www.premierleague.com/en/matches",
-      "யாழ்ப்பாணம் தொல்லியல் -> Mugs: Insulated Travel Mugs, Cups & Bottles | YETI | https://www.yeti.com/drinkware/coffee-tea/mugs",
-      "இலங்கை நடுகல் -> It probably doesn't matter but...ATC alpine vs. reverso? | https://www.mountainproject.com/forum/topic/121196410/it-probably-does",
-      "இலங்கை பாறை ஓவியம் -> Microsoft - Official Home Page | https://www.microsoft.com/en-us/",
-      "ஈழம் தொல்லியல் பிராமி -> How to reset Fire tablet - About Amazon | https://www.aboutamazon.com/news/devices/reset-fire-tablet",
+      "இலங்கை தமிழ் கல்வெட்டு -> MSN - Official Site | https://www.msn.com/",
+      "யாழ்ப்பாணம் தொல்லியல் -> strong smell of gas around my truck. - Tacoma World | https://www.tacomaworld.com/threads/strong-smell-of-gas-around-my-truc",
+      "இலங்கை நடுகல் -> Shop & Replace Samsung Galaxy S5 Cell Phone Battery | https://www.batteriesplus.com/battery/cell-phone/samsung/galaxy-s5",
+      "இலங்கை பாறை ஓவியம் -> AS.com - Diario online deportivo. Fútbol, motor y mucho más | https://as.com/",
+      "ஈழம் தொல்லியல் பிராமி -> Microsoft - Official Home Page | https://www.microsoft.com/en-us/",
       "Sri Lanka Tamil inscription -> SRI | https://www.sri.com/",
       "Sri Lanka Tamil Brahmi -> SRI | https://www.sri.com/",
-      "Jaffna archaeology -> Microsoft - Official Home Page | https://www.microsoft.com/en-us/",
-      "Vanni archaeology Tamil -> Solis Winery – At Vanni Estate Vineyard | https://www.soliswinery.com/",
-      "Trincomalee Tamil inscription -> Trincomalee - Wikipedia | https://en.m.wikipedia.org/wiki/Trincomalee",
+      "Jaffna archaeology -> LabCycle secures a £1m+ Seed Round | Labcycle | https://labcycle.org/about/news/seed-round/",
+      "Vanni archaeology Tamil -> Wordle - The New York Times | https://www.nytimes.com/games/wordle/index.html",
+      "Trincomalee Tamil inscription -> THE 10 BEST Restaurants in Charlotte (Updated December 2026) | https://www.tripadvisor.com/Restaurants-g49022-Charlotte_North_Carolin",
       "Sri Lanka hero stone -> SRI | https://www.sri.com/",
       "Sri Lanka rock art cave painting -> SRI | https://www.sri.com/"
     ],
-    "openalex_raw": 770
+    "openalex_raw": 771
   },
   "errors": [
     "ddg 202 இலங்கை தமிழ் கல்வெட்டு",
