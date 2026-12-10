@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "backfill": false,
   "sources": {
     "news": {
@@ -7,7 +7,7 @@
       "added": 0
     },
     "web": {
-      "found": 0,
+      "found": 1,
       "added": 0
     },
     "ddg": {
@@ -15,7 +15,7 @@
       "added": 0
     },
     "wikipedia": {
-      "found": 49,
+      "found": 48,
       "added": 0
     },
     "ezhuna": {
@@ -27,8 +27,8 @@
       "added": 0
     },
     "openalex": {
-      "found": 115,
-      "added": 2
+      "found": 118,
+      "added": 1
     },
     "crossref": {
       "found": 7,
@@ -36,22 +36,22 @@
     }
   },
   "stats": {
-    "bing_raw": 132,
+    "bing_raw": 123,
     "bing_sample": [
-      "இலங்கை தமிழ் கல்வெட்டு -> MSN - Official Site | https://www.msn.com/",
-      "யாழ்ப்பாணம் தொல்லியல் -> strong smell of gas around my truck. - Tacoma World | https://www.tacomaworld.com/threads/strong-smell-of-gas-around-my-truc",
-      "இலங்கை நடுகல் -> Shop & Replace Samsung Galaxy S5 Cell Phone Battery | https://www.batteriesplus.com/battery/cell-phone/samsung/galaxy-s5",
-      "இலங்கை பாறை ஓவியம் -> AS.com - Diario online deportivo. Fútbol, motor y mucho más | https://as.com/",
-      "ஈழம் தொல்லியல் பிராமி -> Microsoft - Official Home Page | https://www.microsoft.com/en-us/",
-      "Sri Lanka Tamil inscription -> SRI | https://www.sri.com/",
-      "Sri Lanka Tamil Brahmi -> SRI | https://www.sri.com/",
-      "Jaffna archaeology -> LabCycle secures a £1m+ Seed Round | Labcycle | https://labcycle.org/about/news/seed-round/",
-      "Vanni archaeology Tamil -> Wordle - The New York Times | https://www.nytimes.com/games/wordle/index.html",
-      "Trincomalee Tamil inscription -> THE 10 BEST Restaurants in Charlotte (Updated December 2026) | https://www.tripadvisor.com/Restaurants-g49022-Charlotte_North_Carolin",
-      "Sri Lanka hero stone -> SRI | https://www.sri.com/",
-      "Sri Lanka rock art cave painting -> SRI | https://www.sri.com/"
+      "இலங்கை தமிழ் கல்வெட்டு -> ProRodeo.com | https://www.prorodeo.com/",
+      "யாழ்ப்பாணம் தொல்லியல் -> USPS.com® - USPS Tracking® | https://tools.usps.com/go/TrackConfirmAction!input.action",
+      "இலங்கை நடுகல் -> 550 Meadow Ln, Hinckley, IL 60520 | Zillow | https://www.zillow.com/homedetails/550-Meadow-Ln-Hinckley-IL-60520/617",
+      "இலங்கை பாறை ஓவியம் -> Macy’s– Official Site | https://www.macys.com/",
+      "ஈழம் தொல்லியல் பிராமி -> Gmail - Email from Google | https://mail.google.com/mail",
+      "Sri Lanka Tamil inscription -> Delinquent Tax Recovery & Government Auctions | SRI Services | https://sriservices.com/",
+      "Sri Lanka Tamil Brahmi -> Delinquent Tax Recovery & Government Auctions | SRI Services | https://sriservices.com/",
+      "Jaffna archaeology -> Jaffna - Wikipedia | https://en.wikipedia.org/wiki/Jaffna",
+      "Vanni archaeology Tamil -> Advanced Micro Devices, Inc. (1AMD.MI) Stock Price, News, Quote ... | https://finance.yahoo.com/quote/1AMD.MI/",
+      "Trincomalee Tamil inscription -> Gmail - Email from Google | https://mail.google.com/mail",
+      "Sri Lanka hero stone -> Delinquent Tax Recovery & Government Auctions | SRI Services | https://sriservices.com/",
+      "Sri Lanka rock art cave painting -> Delinquent Tax Recovery & Government Auctions | SRI Services | https://sriservices.com/"
     ],
-    "openalex_raw": 771
+    "openalex_raw": 773
   },
   "errors": [
     "ddg 202 இலங்கை தமிழ் கல்வெட்டு",
