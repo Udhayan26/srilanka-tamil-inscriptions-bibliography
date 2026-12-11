@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "backfill": false,
   "sources": {
     "news": {
@@ -15,7 +15,7 @@
       "added": 0
     },
     "wikipedia": {
-      "found": 48,
+      "found": 47,
       "added": 0
     },
     "ezhuna": {
@@ -27,8 +27,8 @@
       "added": 0
     },
     "openalex": {
-      "found": 118,
-      "added": 1
+      "found": 119,
+      "added": 0
     },
     "crossref": {
       "found": 7,
@@ -36,22 +36,22 @@
     }
   },
   "stats": {
-    "bing_raw": 123,
+    "bing_raw": 140,
     "bing_sample": [
-      "இலங்கை தமிழ் கல்வெட்டு -> ProRodeo.com | https://www.prorodeo.com/",
-      "யாழ்ப்பாணம் தொல்லியல் -> USPS.com® - USPS Tracking® | https://tools.usps.com/go/TrackConfirmAction!input.action",
-      "இலங்கை நடுகல் -> 550 Meadow Ln, Hinckley, IL 60520 | Zillow | https://www.zillow.com/homedetails/550-Meadow-Ln-Hinckley-IL-60520/617",
-      "இலங்கை பாறை ஓவியம் -> Macy’s– Official Site | https://www.macys.com/",
-      "ஈழம் தொல்லியல் பிராமி -> Gmail - Email from Google | https://mail.google.com/mail",
-      "Sri Lanka Tamil inscription -> Delinquent Tax Recovery & Government Auctions | SRI Services | https://sriservices.com/",
-      "Sri Lanka Tamil Brahmi -> Delinquent Tax Recovery & Government Auctions | SRI Services | https://sriservices.com/",
-      "Jaffna archaeology -> Jaffna - Wikipedia | https://en.wikipedia.org/wiki/Jaffna",
-      "Vanni archaeology Tamil -> Advanced Micro Devices, Inc. (1AMD.MI) Stock Price, News, Quote ... | https://finance.yahoo.com/quote/1AMD.MI/",
-      "Trincomalee Tamil inscription -> Gmail - Email from Google | https://mail.google.com/mail",
-      "Sri Lanka hero stone -> Delinquent Tax Recovery & Government Auctions | SRI Services | https://sriservices.com/",
-      "Sri Lanka rock art cave painting -> Delinquent Tax Recovery & Government Auctions | SRI Services | https://sriservices.com/"
+      "இலங்கை தமிழ் கல்வெட்டு -> Microsoft - Official Home Page | https://www.microsoft.com/en-us/",
+      "யாழ்ப்பாணம் தொல்லியல் -> Microsoft - Official Home Page | https://www.microsoft.com/en-us/",
+      "இலங்கை நடுகல் -> Dropped a USPS package at a UPS store PLEASE HELP : r/UPS - Reddit | https://www.reddit.com/r/UPS/comments/gy13yj/dropped_a_usps_package_at",
+      "இலங்கை பாறை ஓவியம் -> AT&T® Official - Entertainment, TV, Wireless & Internet | https://www.att.com/",
+      "ஈழம் தொல்லியல் பிராமி -> The World Clock — Worldwide - timeanddate.com | https://www.timeanddate.com/worldclock/?sort=1.",
+      "Sri Lanka Tamil inscription -> SRI | https://www.sri.com/",
+      "Sri Lanka Tamil Brahmi -> SRI | https://www.sri.com/",
+      "Jaffna archaeology -> Jaffna - Wikipedia | https://en.m.wikipedia.org/wiki/Jaffna",
+      "Vanni archaeology Tamil -> AOL - login | https://mail.aol.com/",
+      "Trincomalee Tamil inscription -> Fun Time Cardigan | AllFreeCrochet.com | https://www.allfreecrochet.com/Sweaters-and-Ponchos/Fun-Time-Cardigan-",
+      "Sri Lanka hero stone -> SRI | https://www.sri.com/",
+      "Sri Lanka rock art cave painting -> SRI | https://www.sri.com/"
     ],
-    "openalex_raw": 773
+    "openalex_raw": 772
   },
   "errors": [
     "ddg 202 இலங்கை தமிழ் கல்வெட்டு",
