@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "backfill": false,
   "sources": {
     "news": {
@@ -7,7 +7,7 @@
       "added": 0
     },
     "web": {
-      "found": 1,
+      "found": 2,
       "added": 0
     },
     "ddg": {
@@ -15,7 +15,7 @@
       "added": 0
     },
     "wikipedia": {
-      "found": 47,
+      "found": 30,
       "added": 0
     },
     "ezhuna": {
@@ -36,22 +36,22 @@
     }
   },
   "stats": {
-    "bing_raw": 140,
+    "bing_raw": 139,
     "bing_sample": [
-      "இலங்கை தமிழ் கல்வெட்டு -> Microsoft - Official Home Page | https://www.microsoft.com/en-us/",
-      "யாழ்ப்பாணம் தொல்லியல் -> Microsoft - Official Home Page | https://www.microsoft.com/en-us/",
-      "இலங்கை நடுகல் -> Dropped a USPS package at a UPS store PLEASE HELP : r/UPS - Reddit | https://www.reddit.com/r/UPS/comments/gy13yj/dropped_a_usps_package_at",
-      "இலங்கை பாறை ஓவியம் -> AT&T® Official - Entertainment, TV, Wireless & Internet | https://www.att.com/",
-      "ஈழம் தொல்லியல் பிராமி -> The World Clock — Worldwide - timeanddate.com | https://www.timeanddate.com/worldclock/?sort=1.",
-      "Sri Lanka Tamil inscription -> SRI | https://www.sri.com/",
-      "Sri Lanka Tamil Brahmi -> SRI | https://www.sri.com/",
-      "Jaffna archaeology -> Jaffna - Wikipedia | https://en.m.wikipedia.org/wiki/Jaffna",
-      "Vanni archaeology Tamil -> AOL - login | https://mail.aol.com/",
-      "Trincomalee Tamil inscription -> Fun Time Cardigan | AllFreeCrochet.com | https://www.allfreecrochet.com/Sweaters-and-Ponchos/Fun-Time-Cardigan-",
-      "Sri Lanka hero stone -> SRI | https://www.sri.com/",
-      "Sri Lanka rock art cave painting -> SRI | https://www.sri.com/"
+      "இலங்கை தமிழ் கல்வெட்டு -> Thanksgiving Readings: Interfaith & Secular Gratitude | https://www.patheos.com/blogs/ecopreacher/2017/11/thanksgiving-interfa",
+      "யாழ்ப்பாணம் தொல்லியல் -> Where is my 1099 tax form? : Stripe: Help & Support | https://support.stripe.com/express/questions/where-is-my-1099-tax-form",
+      "இலங்கை நடுகல் -> Office Depot OfficeMax | Official Online Store | https://www.officedepot.com/",
+      "இலங்கை பாறை ஓவியம் -> recoil_tiktok - Reddit | https://www.reddit.com/r/recoil_tiktok/about/",
+      "ஈழம் தொல்லியல் பிராமி -> NJ Toll Increases: What You’ll Pay With and Without E-ZPass ... | https://thedigestonline.com/news/how-much-more-nj-drivers-pay-in-tolls",
+      "Sri Lanka Tamil inscription -> SRI en Línea - Inicio | https://srienlinea.sri.gob.ec/sri-en-linea/",
+      "Sri Lanka Tamil Brahmi -> SRI en Línea - Inicio | https://srienlinea.sri.gob.ec/sri-en-linea/",
+      "Jaffna archaeology -> Jaffna - Wikipedia | https://en.wikipedia.org/wiki/Jaffna",
+      "Vanni archaeology Tamil -> Vanni Eyewear - Made in Italy, for sure from 1987 | https://www.vanniocchiali.com/",
+      "Trincomalee Tamil inscription -> Trincomalee - Wikipedia | https://en.wikipedia.org/wiki/Trincomalee",
+      "Sri Lanka hero stone -> SRI en Línea - Inicio | https://srienlinea.sri.gob.ec/sri-en-linea/",
+      "Sri Lanka rock art cave painting -> SRI en Línea - Inicio | https://srienlinea.sri.gob.ec/sri-en-linea/"
     ],
-    "openalex_raw": 772
+    "openalex_raw": 773
   },
   "errors": [
     "ddg 202 இலங்கை தமிழ் கல்வெட்டு",
