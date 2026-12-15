@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "backfill": false,
   "sources": {
     "news": {
@@ -15,8 +15,8 @@
       "added": 0
     },
     "wikipedia": {
-      "found": 49,
-      "added": 0
+      "found": 50,
+      "added": 1
     },
     "ezhuna": {
       "found": 186,
@@ -27,7 +27,7 @@
       "added": 0
     },
     "openalex": {
-      "found": 118,
+      "found": 117,
       "added": 0
     },
     "crossref": {
@@ -36,17 +36,17 @@
     }
   },
   "stats": {
-    "bing_raw": 128,
+    "bing_raw": 138,
     "bing_sample": [
-      "இலங்கை தமிழ் கல்வெட்டு -> Sign in or create an account | Claude.ai | https://claude.ai/",
-      "யாழ்ப்பாணம் தொல்லியல் -> The Twin Towers Had Their Own Zip Codes - funfactz.com | https://funfactz.com/history/the-world-trade-center-towers-used-to-hav",
-      "இலங்கை நடுகல் -> Connections Hint Today — NYT Clues & Answers | https://www.wordhint.net/connections/hint/today/",
-      "இலங்கை பாறை ஓவியம் -> Chicago Catholic Youth League | https://chicagocatholicyouthleague.org/",
-      "ஈழம் தொல்லியல் பிராமி -> Straight Talk - Official Site | https://www.straighttalk.com/wps/portal/home/",
+      "இலங்கை தமிழ் கல்வெட்டு -> Lappi | https://lapland.fi/en/home/",
+      "யாழ்ப்பாணம் தொல்லியல் -> Microsoft - Official Home Page | https://www.microsoft.com/en-us/",
+      "இலங்கை நடுகல் -> Forgot Password/Username? – Wells Fargo | https://www.wellsfargo.com/help/online-banking/sign-on-faqs/",
+      "இலங்கை பாறை ஓவியம் -> Are older White's detectors worth buying? Are they inferior? | https://metaldetectingforum.com/index.php?threads/are-older-whites-det",
+      "ஈழம் தொல்லியல் பிராமி -> FedEx | https://www.fedex.com/en-us/tracking.html",
       "Sri Lanka Tamil inscription -> SRI | https://www.sri.com/",
       "Sri Lanka Tamil Brahmi -> SRI | https://www.sri.com/",
-      "Jaffna archaeology -> Jaffna - Wikipedia | https://en.wikipedia.org/wiki/Jaffna",
-      "Vanni archaeology Tamil -> Language Exchange | Practice & Learn Languages with Penpals | https://language.exchange/",
+      "Jaffna archaeology -> University of Washington Athletics | https://gohuskies.com/",
+      "Vanni archaeology Tamil -> What time is it in Seattle, United States right now? | https://24timezones.com/Seattle/time",
       "Trincomalee Tamil inscription -> Trincomalee - Wikipedia | https://en.wikipedia.org/wiki/Trincomalee",
       "Sri Lanka hero stone -> SRI | https://www.sri.com/",
       "Sri Lanka rock art cave painting -> SRI | https://www.sri.com/"
