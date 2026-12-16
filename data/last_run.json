@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "backfill": false,
   "sources": {
     "news": {
@@ -16,7 +16,7 @@
     },
     "wikipedia": {
       "found": 50,
-      "added": 1
+      "added": 0
     },
     "ezhuna": {
       "found": 186,
@@ -36,17 +36,17 @@
     }
   },
   "stats": {
-    "bing_raw": 138,
+    "bing_raw": 140,
     "bing_sample": [
-      "இலங்கை தமிழ் கல்வெட்டு -> Lappi | https://lapland.fi/en/home/",
-      "யாழ்ப்பாணம் தொல்லியல் -> Microsoft - Official Home Page | https://www.microsoft.com/en-us/",
-      "இலங்கை நடுகல் -> Forgot Password/Username? – Wells Fargo | https://www.wellsfargo.com/help/online-banking/sign-on-faqs/",
-      "இலங்கை பாறை ஓவியம் -> Are older White's detectors worth buying? Are they inferior? | https://metaldetectingforum.com/index.php?threads/are-older-whites-det",
-      "ஈழம் தொல்லியல் பிராமி -> FedEx | https://www.fedex.com/en-us/tracking.html",
+      "இலங்கை தமிழ் கல்வெட்டு -> Outlook.com - Official Site | https://www.outlook.com",
+      "யாழ்ப்பாணம் தொல்லியல் -> Delta Air Lines - Airline Tickets and Airfare to Worldwide ... | https://www.delta.com/",
+      "இலங்கை நடுகல் -> Lowe’s Home Improvement | https://www.lowes.com/",
+      "இலங்கை பாறை ஓவியம் -> Unable to access favorite porn site, eporner.com, on my home internet  | https://www.reddit.com/r/computerhelp/comments/3rqgor/unable_to_access",
+      "ஈழம் தொல்லியல் பிராமி -> THE 10 BEST Pizza Places in Olathe (Updated 2026) - Tripadvisor | https://www.tripadvisor.com/Restaurants-g38954-c31-Olathe_Kansas.html",
       "Sri Lanka Tamil inscription -> SRI | https://www.sri.com/",
       "Sri Lanka Tamil Brahmi -> SRI | https://www.sri.com/",
-      "Jaffna archaeology -> University of Washington Athletics | https://gohuskies.com/",
-      "Vanni archaeology Tamil -> What time is it in Seattle, United States right now? | https://24timezones.com/Seattle/time",
+      "Jaffna archaeology -> Jaffna - Wikipedia | https://en.m.wikipedia.org/wiki/Jaffna",
+      "Vanni archaeology Tamil -> How to Store Dates: 10 Steps (with Pictures) - wikiHow | https://www.wikihow.com/Store-Dates",
       "Trincomalee Tamil inscription -> Trincomalee - Wikipedia | https://en.wikipedia.org/wiki/Trincomalee",
       "Sri Lanka hero stone -> SRI | https://www.sri.com/",
       "Sri Lanka rock art cave painting -> SRI | https://www.sri.com/"
