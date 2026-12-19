@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "backfill": false,
   "sources": {
     "news": {
@@ -7,7 +7,7 @@
       "added": 0
     },
     "web": {
-      "found": 1,
+      "found": 0,
       "added": 0
     },
     "ddg": {
@@ -36,18 +36,18 @@
     }
   },
   "stats": {
-    "bing_raw": 137,
+    "bing_raw": 140,
     "bing_sample": [
-      "இலங்கை தமிழ் கல்வெட்டு -> Google | https://www.google.com/fbx?fbx=snake_arcade",
-      "யாழ்ப்பாணம் தொல்லியல் -> 2. Bundesliga | Die offizielle Seite | https://www.bundesliga.com/de/2bundesliga",
-      "இலங்கை நடுகல் -> Ohio law protects you in the transaction | https://www.ohiorealtors.org/required-disclosure-forms/",
-      "இலங்கை பாறை ஓவியம் -> ProxySite.com - Free Web Proxy Site | https://www.proxysite.com/",
-      "ஈழம் தொல்லியல் பிராமி -> Planet Fitness - Official Site | https://www.planetfitness.com/",
+      "இலங்கை தமிழ் கல்வெட்டு -> State of New York et al v. Donald J. Trump et al, 1 ... | https://law.justia.com/cases/federal/district-courts/new-york/nysdce/1",
+      "யாழ்ப்பாணம் தொல்லியல் -> GitHub - Azure/agent-landing-zone: Enterprise-grade landing zone for A | https://github.com/Azure/agent-landing-zone",
+      "இலங்கை நடுகல் -> Universal AI is “a pathway to AI fluency that’s ... - MIT News | https://news.mit.edu/2026/universal-ai-pathway-to-ai-fluency-accessibl",
+      "இலங்கை பாறை ஓவியம் -> IND A vs AUS A 2026 Live Streaming Info, 2nd Unofficial ODI at Cricket | https://www.india.com/sports/cricket/ind-a-vs-aus-a-2026-live-streamin",
+      "ஈழம் தொல்லியல் பிராமி -> TODAY'S RESULT - Dhan kesari | http://dhankesari.com/todays.php",
       "Sri Lanka Tamil inscription -> SRI | https://www.sri.com/",
       "Sri Lanka Tamil Brahmi -> SRI | https://www.sri.com/",
-      "Jaffna archaeology -> CUNY Login | https://brightspace.cuny.edu/d2l/login?sessionExpired=0&target=%2Fd2l%",
-      "Vanni archaeology Tamil -> LA NOSTRA AZIENDA FESTEGGIA 50 ANNI DI ATTIVITA' - Vamacart | https://www.vamacart.it/la-nostra-azienda-festeggia-50-anni-di-attivit",
-      "Trincomalee Tamil inscription -> Trincomalee - Wikipedia | https://en.m.wikipedia.org/wiki/Trincomalee",
+      "Jaffna archaeology -> Jaffna - Wikipedia | https://en.wikipedia.org/wiki/Jaffna",
+      "Vanni archaeology Tamil -> Vanni Eyewear - Made in Italy, for sure from 1987 | https://www.vanniocchiali.com/",
+      "Trincomalee Tamil inscription -> Trincomalee - Wikipedia | https://en.wikipedia.org/wiki/Trincomalee",
       "Sri Lanka hero stone -> SRI | https://www.sri.com/",
       "Sri Lanka rock art cave painting -> SRI | https://www.sri.com/"
     ],
