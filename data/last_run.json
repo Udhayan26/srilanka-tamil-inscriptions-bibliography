@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "backfill": false,
   "sources": {
     "news": {
@@ -7,7 +7,7 @@
       "added": 0
     },
     "web": {
-      "found": 1,
+      "found": 0,
       "added": 0
     },
     "ddg": {
@@ -15,7 +15,7 @@
       "added": 0
     },
     "wikipedia": {
-      "found": 49,
+      "found": 47,
       "added": 0
     },
     "ezhuna": {
@@ -36,20 +36,20 @@
     }
   },
   "stats": {
-    "bing_raw": 140,
+    "bing_raw": 127,
     "bing_sample": [
-      "இலங்கை தமிழ் கல்வெட்டு -> Public \"in a relationship\" Facebook status without news feeding? | https://webapps.stackexchange.com/questions/102853/public-in-a-relatio",
-      "யாழ்ப்பாணம் தொல்லியல் -> Amazon.com: Amazon Prime | https://www.amazon.com/amazonprime",
-      "இலங்கை நடுகல் -> Yahoo Mail - Free Email with 1000 GB of Storage | https://mail.yahoo.com/",
-      "இலங்கை பாறை ஓவியம் -> Cheapflights.com - Please verify that you are a real user | https://www.cheapflights.com/",
-      "ஈழம் தொல்லியல் பிராமி -> Burlesque - Wikipedia | https://en.m.wikipedia.org/wiki/Burlesque",
-      "Sri Lanka Tamil inscription -> SRI | https://www.sri.com/",
-      "Sri Lanka Tamil Brahmi -> SRI | https://www.sri.com/",
-      "Jaffna archaeology -> Microsoft - Official Home Page | https://www.microsoft.com/en-us/",
-      "Vanni archaeology Tamil -> Bedroom Sets - Ashley | https://www.ashleyfurniture.com/c/furniture/sets/bedroom-sets/",
-      "Trincomalee Tamil inscription -> Find JJ Fish & Chicken Locations – Delivery & Pickup Near You | https://jjsfishchicken.com/location-page/",
-      "Sri Lanka hero stone -> SRI | https://www.sri.com/",
-      "Sri Lanka rock art cave painting -> SRI | https://www.sri.com/"
+      "இலங்கை தமிழ் கல்வெட்டு -> xHamster - Free Porn Videos & XXX Movies - Sex Videos Tube | https://xhamster.com/",
+      "யாழ்ப்பாணம் தொல்லியல் -> Keno - Massachusetts Lottery | https://www.masslottery.com/games/keno.html",
+      "இலங்கை நடுகல் -> 10 Best Portage Hotels, United States (From $63) - Booking.com | https://www.booking.com/city/us/portage.html",
+      "இலங்கை பாறை ஓவியம் -> 5530 Bayview Dr, Fort Lauderdale, FL 33308 - realtor.com | https://www.realtor.com/realestateandhomes-detail/5530-Bayview-Dr_Fort",
+      "ஈழம் தொல்லியல் பிராமி -> Wayfair - Official Site | https://www.wayfair.com/",
+      "Sri Lanka Tamil inscription -> SRI en Línea - Inicio | https://srienlinea.sri.gob.ec/sri-en-linea/",
+      "Sri Lanka Tamil Brahmi -> SRI en Línea - Inicio | https://srienlinea.sri.gob.ec/sri-en-linea/",
+      "Jaffna archaeology -> Salón México - Wikipedia | https://en.wikipedia.org/wiki/Sal%C3%B3n_M%C3%A9xico",
+      "Vanni archaeology Tamil -> Vanni Eyewear - Made in Italy, for sure from 1987 | https://www.vanniocchiali.com/",
+      "Trincomalee Tamil inscription -> Trincomalee - Wikipedia | https://en.wikipedia.org/wiki/Trincomalee",
+      "Sri Lanka hero stone -> SRI en Línea - Inicio | https://srienlinea.sri.gob.ec/sri-en-linea/",
+      "Sri Lanka rock art cave painting -> SRI en Línea - Inicio | https://srienlinea.sri.gob.ec/sri-en-linea/"
     ],
     "openalex_raw": 778
   },
