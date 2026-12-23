@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "backfill": false,
   "sources": {
     "news": {
@@ -7,7 +7,7 @@
       "added": 0
     },
     "web": {
-      "found": 2,
+      "found": 0,
       "added": 0
     },
     "ddg": {
@@ -15,7 +15,7 @@
       "added": 0
     },
     "wikipedia": {
-      "found": 50,
+      "found": 47,
       "added": 0
     },
     "ezhuna": {
@@ -27,8 +27,8 @@
       "added": 0
     },
     "openalex": {
-      "found": 118,
-      "added": 1
+      "found": 117,
+      "added": 0
     },
     "crossref": {
       "found": 7,
@@ -36,18 +36,18 @@
     }
   },
   "stats": {
-    "bing_raw": 140,
+    "bing_raw": 133,
     "bing_sample": [
-      "இலங்கை தமிழ் கல்வெட்டு -> TeamViewer – Remote Support, Remote Access, Service Desk ... | https://www.teamviewer.com/en/",
-      "யாழ்ப்பாணம் தொல்லியல் -> Etsy - Official Site | https://www.etsy.com/",
-      "இலங்கை நடுகல் -> Microsoft - Official Home Page | https://www.microsoft.com/en-us/",
-      "இலங்கை பாறை ஓவியம் -> Genetic Counseling and Testing - MercyOne | https://www.mercyone.org/services/cancer-care/genetic-counseling-and-t",
-      "ஈழம் தொல்லியல் பிராமி -> TOP 10 BEST Gift Baskets in Toronto, ON - (2026 Guide) - Yelp | https://www.yelp.ca/search?find_desc=Gift+Baskets&find_loc=Toronto%2C+",
+      "இலங்கை தமிழ் கல்வெட்டு -> Microsoft - Official Home Page | https://www.microsoft.com/en-us/",
+      "யாழ்ப்பாணம் தொல்லியல் -> Seagrass Furniture|Living Room and Bedroom - Wicker Paradise | https://www.wickerparadise.com/seagrass.html",
+      "இலங்கை நடுகல் -> Walmart Stores Near Me - Locations, Hours & Services | https://www.walmart.com/store-finder",
+      "இலங்கை பாறை ஓவியம் -> Apothecarium Salisbury Dispensary | Recreational Cannabis ... | https://shop.apothecarium.com/salisbury/recreational",
+      "ஈழம் தொல்லியல் பிராமி -> kids (para Niños ) | Nemours KidsHealth | https://kidshealth.org/es/kids/",
       "Sri Lanka Tamil inscription -> SRI | https://www.sri.com/",
       "Sri Lanka Tamil Brahmi -> SRI | https://www.sri.com/",
       "Jaffna archaeology -> Jaffna - Wikipedia | https://en.wikipedia.org/wiki/Jaffna",
-      "Vanni archaeology Tamil -> Grays Harbor County November 4, 2025 General Election | https://results.vote.wa.gov/results/20251104/graysharbor/",
-      "Trincomalee Tamil inscription -> Trincomalee - Wikipedia | https://en.m.wikipedia.org/wiki/Trincomalee",
+      "Vanni archaeology Tamil -> Vanni Eyewear - Made in Italy, for sure from 1987 | https://www.vanniocchiali.com/",
+      "Trincomalee Tamil inscription -> Trincomalee on Instagram • Photos and Videos | https://www.instagram.com/explore/locations/235516882/trincomalee/",
       "Sri Lanka hero stone -> SRI | https://www.sri.com/",
       "Sri Lanka rock art cave painting -> SRI | https://www.sri.com/"
     ],
