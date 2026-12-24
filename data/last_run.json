@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "backfill": false,
   "sources": {
     "news": {
@@ -15,7 +15,7 @@
       "added": 0
     },
     "wikipedia": {
-      "found": 47,
+      "found": 48,
       "added": 0
     },
     "ezhuna": {
@@ -27,7 +27,7 @@
       "added": 0
     },
     "openalex": {
-      "found": 117,
+      "found": 16,
       "added": 0
     },
     "crossref": {
@@ -36,22 +36,22 @@
     }
   },
   "stats": {
-    "bing_raw": 133,
+    "bing_raw": 140,
     "bing_sample": [
-      "இலங்கை தமிழ் கல்வெட்டு -> Microsoft - Official Home Page | https://www.microsoft.com/en-us/",
-      "யாழ்ப்பாணம் தொல்லியல் -> Seagrass Furniture|Living Room and Bedroom - Wicker Paradise | https://www.wickerparadise.com/seagrass.html",
-      "இலங்கை நடுகல் -> Walmart Stores Near Me - Locations, Hours & Services | https://www.walmart.com/store-finder",
-      "இலங்கை பாறை ஓவியம் -> Apothecarium Salisbury Dispensary | Recreational Cannabis ... | https://shop.apothecarium.com/salisbury/recreational",
-      "ஈழம் தொல்லியல் பிராமி -> kids (para Niños ) | Nemours KidsHealth | https://kidshealth.org/es/kids/",
+      "இலங்கை தமிழ் கல்வெட்டு -> Mic Test | https://mictests.com/",
+      "யாழ்ப்பாணம் தொல்லியல் -> Tamsulosin: Uses, Dosage & Side Effects - Drugs.com | https://www.drugs.com/tamsulosin.html",
+      "இலங்கை நடுகல் -> Green Amethyst Necklaces & Pendants in Gold | True Sanity | https://www.truesanity.com/collections/green-amethyst-necklaces",
+      "இலங்கை பாறை ஓவியம் -> Current time in London, United Kingdom | https://24timezones.com/London/time",
+      "ஈழம் தொல்லியல் பிராமி -> VINDICATE Definition & Meaning - Merriam-Webster | https://www.merriam-webster.com/dictionary/vindicate",
       "Sri Lanka Tamil inscription -> SRI | https://www.sri.com/",
       "Sri Lanka Tamil Brahmi -> SRI | https://www.sri.com/",
       "Jaffna archaeology -> Jaffna - Wikipedia | https://en.wikipedia.org/wiki/Jaffna",
-      "Vanni archaeology Tamil -> Vanni Eyewear - Made in Italy, for sure from 1987 | https://www.vanniocchiali.com/",
-      "Trincomalee Tamil inscription -> Trincomalee on Instagram • Photos and Videos | https://www.instagram.com/explore/locations/235516882/trincomalee/",
+      "Vanni archaeology Tamil -> Best Restaurants in Oregon - Tripadvisor | https://www.tripadvisor.com/Restaurants-g28958-Oregon.html",
+      "Trincomalee Tamil inscription -> The Home Depot - Official Site. | https://www.homedepot.com/",
       "Sri Lanka hero stone -> SRI | https://www.sri.com/",
       "Sri Lanka rock art cave painting -> SRI | https://www.sri.com/"
     ],
-    "openalex_raw": 778
+    "openalex_raw": 104
   },
   "errors": [
     "ddg 202 இலங்கை தமிழ் கல்வெட்டு",
