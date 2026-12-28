@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "backfill": false,
   "sources": {
     "news": {
@@ -15,7 +15,7 @@
       "added": 0
     },
     "wikipedia": {
-      "found": 45,
+      "found": 48,
       "added": 0
     },
     "ezhuna": {
@@ -27,8 +27,8 @@
       "added": 0
     },
     "openalex": {
-      "found": 96,
-      "added": 0
+      "found": 120,
+      "added": 4
     },
     "crossref": {
       "found": 7,
@@ -36,22 +36,22 @@
     }
   },
   "stats": {
-    "bing_raw": 116,
+    "bing_raw": 137,
     "bing_sample": [
-      "இலங்கை தமிழ் கல்வெட்டு -> Instagram | https://www.instagram.com/explore/locations/1452050245558535/",
-      "யாழ்ப்பாணம் தொல்லியல் -> UpToDate - Official Site | https://www.uptodate.com/home",
-      "இலங்கை நடுகல் -> Instagram | https://www.instagram.com/explore/locations/1452050245558535/",
-      "இலங்கை பாறை ஓவியம் -> Instagram | https://www.instagram.com/explore/locations/1452050245558535/",
-      "ஈழம் தொல்லியல் பிராமி -> Sports Direct UK: Sports Shoes, Sportswear & Equipment | https://www.sportsdirect.com/",
+      "இலங்கை தமிழ் கல்வெட்டு -> 10 Days from Today - Date Calculator | https://timedatecalc.com/10-days-from-today",
+      "யாழ்ப்பாணம் தொல்லியல் -> Free Porn Videos & Sex Movies - Porno, XXX, Porn Tube | Pornhub | https://www.pornhub.com/",
+      "இலங்கை நடுகல் -> Welcome to Python.org | https://www.python.org/",
+      "இலங்கை பாறை ஓவியம் -> Antenna TV - Sitcoms Online Message Boards - Forums | https://www.sitcomsonline.com/boards/forumdisplay.php?f=3708",
+      "ஈழம் தொல்லியல் பிராமி -> Vrbo | Book Your Vacation Home Rentals: Beach Houses, Cabins, Condos & | https://www.vrbo.com/",
       "Sri Lanka Tamil inscription -> SRI | https://www.sri.com/",
       "Sri Lanka Tamil Brahmi -> SRI | https://www.sri.com/",
-      "Jaffna archaeology -> Jaffna - Wikipedia | https://en.wikipedia.org/wiki/Jaffna",
-      "Vanni archaeology Tamil -> Vanni Eyewear - Made in Italy, for sure from 1987 | https://www.vanniocchiali.com/",
-      "Trincomalee Tamil inscription -> Trincomalee on Instagram • Photos and Videos | https://www.instagram.com/explore/locations/235516882/trincomalee/",
+      "Jaffna archaeology -> Jaffna - Wikipedia | https://en.m.wikipedia.org/wiki/Jaffna",
+      "Vanni archaeology Tamil -> Connections NYT: Hints For Today's Puzzle, Sun, Dec 27 | https://word.tips/connections-hints-today/",
+      "Trincomalee Tamil inscription -> Trincomalee - Wikipedia | https://en.wikipedia.org/wiki/Trincomalee",
       "Sri Lanka hero stone -> SRI | https://www.sri.com/",
       "Sri Lanka rock art cave painting -> SRI | https://www.sri.com/"
     ],
-    "openalex_raw": 584
+    "openalex_raw": 778
   },
   "errors": [
     "ddg 202 இலங்கை தமிழ் கல்வெட்டு",
