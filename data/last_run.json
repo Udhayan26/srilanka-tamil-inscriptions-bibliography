@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "backfill": false,
   "sources": {
     "news": {
@@ -27,8 +27,8 @@
       "added": 0
     },
     "openalex": {
-      "found": 120,
-      "added": 4
+      "found": 59,
+      "added": 0
     },
     "crossref": {
       "found": 7,
@@ -36,22 +36,22 @@
     }
   },
   "stats": {
-    "bing_raw": 137,
+    "bing_raw": 135,
     "bing_sample": [
-      "இலங்கை தமிழ் கல்வெட்டு -> 10 Days from Today - Date Calculator | https://timedatecalc.com/10-days-from-today",
-      "யாழ்ப்பாணம் தொல்லியல் -> Free Porn Videos & Sex Movies - Porno, XXX, Porn Tube | Pornhub | https://www.pornhub.com/",
-      "இலங்கை நடுகல் -> Welcome to Python.org | https://www.python.org/",
-      "இலங்கை பாறை ஓவியம் -> Antenna TV - Sitcoms Online Message Boards - Forums | https://www.sitcomsonline.com/boards/forumdisplay.php?f=3708",
-      "ஈழம் தொல்லியல் பிராமி -> Vrbo | Book Your Vacation Home Rentals: Beach Houses, Cabins, Condos & | https://www.vrbo.com/",
+      "இலங்கை தமிழ் கல்வெட்டு -> Watch out for latest \"Duke Energy\" scam (Star: bill, firms ... | https://www.city-data.com/forum/greensboro-winston-salem-high-point/24",
+      "யாழ்ப்பாணம் தொல்லியல் -> Amazon.com. Spend less. Smile more. | https://www.amazon.com/",
+      "இலங்கை நடுகல் -> Ford - Official Site | https://www.ford.com/",
+      "இலங்கை பாறை ஓவியம் -> Google AI - How we're making AI helpful for everyone | https://ai.google/",
+      "ஈழம் தொல்லியல் பிராமி -> 17 Best Things to Do in Hanoi, Vietnam - Lonely Planet | https://www.lonelyplanet.com/articles/top-things-to-do-in-hanoi",
       "Sri Lanka Tamil inscription -> SRI | https://www.sri.com/",
       "Sri Lanka Tamil Brahmi -> SRI | https://www.sri.com/",
       "Jaffna archaeology -> Jaffna - Wikipedia | https://en.m.wikipedia.org/wiki/Jaffna",
-      "Vanni archaeology Tamil -> Connections NYT: Hints For Today's Puzzle, Sun, Dec 27 | https://word.tips/connections-hints-today/",
-      "Trincomalee Tamil inscription -> Trincomalee - Wikipedia | https://en.wikipedia.org/wiki/Trincomalee",
+      "Vanni archaeology Tamil -> Vanni Eyewear - Made in Italy, for sure from 1987 | https://www.vanniocchiali.com/",
+      "Trincomalee Tamil inscription -> USPS Tracking® | USPS | https://tools.usps.com/tracking/9534610866516028793854",
       "Sri Lanka hero stone -> SRI | https://www.sri.com/",
       "Sri Lanka rock art cave painting -> SRI | https://www.sri.com/"
     ],
-    "openalex_raw": 778
+    "openalex_raw": 326
   },
   "errors": [
     "ddg 202 இலங்கை தமிழ் கல்வெட்டு",
