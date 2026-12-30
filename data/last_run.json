@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "backfill": false,
   "sources": {
     "news": {
-      "found": 0,
-      "added": 0
+      "found": 1,
+      "added": 1
     },
     "web": {
       "found": 1,
@@ -15,11 +15,11 @@
       "added": 0
     },
     "wikipedia": {
-      "found": 48,
+      "found": 44,
       "added": 0
     },
     "ezhuna": {
-      "found": 186,
+      "found": 0,
       "added": 0
     },
     "noolaham": {
@@ -27,7 +27,7 @@
       "added": 0
     },
     "openalex": {
-      "found": 59,
+      "found": 120,
       "added": 0
     },
     "crossref": {
@@ -36,22 +36,22 @@
     }
   },
   "stats": {
-    "bing_raw": 135,
+    "bing_raw": 139,
     "bing_sample": [
-      "இலங்கை தமிழ் கல்வெட்டு -> Watch out for latest \"Duke Energy\" scam (Star: bill, firms ... | https://www.city-data.com/forum/greensboro-winston-salem-high-point/24",
-      "யாழ்ப்பாணம் தொல்லியல் -> Amazon.com. Spend less. Smile more. | https://www.amazon.com/",
-      "இலங்கை நடுகல் -> Ford - Official Site | https://www.ford.com/",
-      "இலங்கை பாறை ஓவியம் -> Google AI - How we're making AI helpful for everyone | https://ai.google/",
-      "ஈழம் தொல்லியல் பிராமி -> 17 Best Things to Do in Hanoi, Vietnam - Lonely Planet | https://www.lonelyplanet.com/articles/top-things-to-do-in-hanoi",
+      "இலங்கை தமிழ் கல்வெட்டு -> Home - BBC News | http://www.bbc.com/news",
+      "யாழ்ப்பாணம் தொல்லியல் -> FedEx | https://www.fedex.com/en-us/tracking.html",
+      "இலங்கை நடுகல் -> 13 'Attack On Titan' Fan Theories That Sounded Convincing - Ranker | https://www.ranker.com/list/attack-on-titan-fan-theories-that-were-deb",
+      "இலங்கை பாறை ஓவியம் -> Microsoft – AI, Cloud, Productivity, Computing, Gaming & Apps | https://www.microsoft.com/en-us",
+      "ஈழம் தொல்லியல் பிராமி -> 1000+ Tropical Fish Pictures | Download Free Images on Unsplash | https://unsplash.com/s/photos/tropical-fish",
       "Sri Lanka Tamil inscription -> SRI | https://www.sri.com/",
       "Sri Lanka Tamil Brahmi -> SRI | https://www.sri.com/",
-      "Jaffna archaeology -> Jaffna - Wikipedia | https://en.m.wikipedia.org/wiki/Jaffna",
-      "Vanni archaeology Tamil -> Vanni Eyewear - Made in Italy, for sure from 1987 | https://www.vanniocchiali.com/",
-      "Trincomalee Tamil inscription -> USPS Tracking® | USPS | https://tools.usps.com/tracking/9534610866516028793854",
+      "Jaffna archaeology -> next Crossword Clue - Wordplays.com | https://www.wordplays.com/crossword-solver/next",
+      "Vanni archaeology Tamil -> Configuration With Bass and High very powerful, but with ... - FxSound | https://forum.fxsound.com/t/configuration-with-bass-and-high-very-powe",
+      "Trincomalee Tamil inscription -> Trincomalee - Wikipedia | https://en.wikipedia.org/wiki/Trincomalee",
       "Sri Lanka hero stone -> SRI | https://www.sri.com/",
       "Sri Lanka rock art cave painting -> SRI | https://www.sri.com/"
     ],
-    "openalex_raw": 326
+    "openalex_raw": 778
   },
   "errors": [
     "ddg 202 இலங்கை தமிழ் கல்வெட்டு",
@@ -67,6 +67,24 @@
     "ddg 202 Sri Lanka hero stone",
     "ddg 202 Sri Lanka rock art cave painting",
     "ddg 202 Kantarodai archaeology",
-    "ddg 202 Tamil coins Sri Lanka archaeology"
+    "ddg 202 Tamil coins Sri Lanka archaeology",
+    "ConnectTimeout https://www.ezhunaonline.com/wp-json/wp/v2/posts?per_page=100&_embed=author&search=%E0%AE%95%E0%AE%B2%E0%AF%8D%E0%AE%B5%E0%AF%86%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%A",
+    "ConnectTimeout https://www.ezhunaonline.com/wp-json/wp/v2/posts?per_page=100&_embed=author&search=%E0%AE%95%E0%AE%B2%E0%AF%8D%E0%AE%B5%E0%AF%86%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%A",
+    "ConnectTimeout https://www.ezhunaonline.com/wp-json/wp/v2/posts?per_page=100&_embed=author&search=%E0%AE%95%E0%AE%B2%E0%AF%8D%E0%AE%B5%E0%AF%86%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%A",
+    "ConnectTimeout https://www.ezhunaonline.com/wp-json/wp/v2/posts?per_page=100&_embed=author&search=%E0%AE%A4%E0%AF%8A%E0%AE%B2%E0%AF%8D%E0%AE%B2%E0%AE%BF%E0%AE%AF%E0%AE%B2%E0%A",
+    "ConnectTimeout https://www.ezhunaonline.com/wp-json/wp/v2/posts?per_page=100&_embed=author&search=%E0%AE%A4%E0%AF%8A%E0%AE%B2%E0%AF%8D%E0%AE%B2%E0%AE%BF%E0%AE%AF%E0%AE%B2%E0%A",
+    "ConnectTimeout https://www.ezhunaonline.com/wp-json/wp/v2/posts?per_page=100&_embed=author&search=%E0%AE%A4%E0%AF%8A%E0%AE%B2%E0%AF%8D%E0%AE%B2%E0%AE%BF%E0%AE%AF%E0%AE%B2%E0%A",
+    "ConnectTimeout https://www.ezhunaonline.com/wp-json/wp/v2/posts?per_page=100&_embed=author&search=%E0%AE%A8%E0%AE%9F%E0%AF%81%E0%AE%95%E0%AE%B2%E0%AF%8D&page=1",
+    "ConnectTimeout https://www.ezhunaonline.com/wp-json/wp/v2/posts?per_page=100&_embed=author&search=%E0%AE%A8%E0%AE%9F%E0%AF%81%E0%AE%95%E0%AE%B2%E0%AF%8D&page=1",
+    "ConnectTimeout https://www.ezhunaonline.com/wp-json/wp/v2/posts?per_page=100&_embed=author&search=%E0%AE%A8%E0%AE%9F%E0%AF%81%E0%AE%95%E0%AE%B2%E0%AF%8D&page=1",
+    "ConnectTimeout https://www.ezhunaonline.com/wp-json/wp/v2/posts?per_page=100&_embed=author&search=%E0%AE%AA%E0%AE%BE%E0%AE%B1%E0%AF%88%20%E0%AE%93%E0%AE%B5%E0%AE%BF%E0%AE%AF%E",
+    "ConnectTimeout https://www.ezhunaonline.com/wp-json/wp/v2/posts?per_page=100&_embed=author&search=%E0%AE%AA%E0%AE%BE%E0%AE%B1%E0%AF%88%20%E0%AE%93%E0%AE%B5%E0%AE%BF%E0%AE%AF%E",
+    "ConnectTimeout https://www.ezhunaonline.com/wp-json/wp/v2/posts?per_page=100&_embed=author&search=%E0%AE%AA%E0%AE%BE%E0%AE%B1%E0%AF%88%20%E0%AE%93%E0%AE%B5%E0%AE%BF%E0%AE%AF%E",
+    "ConnectTimeout https://www.ezhunaonline.com/wp-json/wp/v2/posts?per_page=100&_embed=author&search=%E0%AE%AA%E0%AE%BF%E0%AE%B0%E0%AE%BE%E0%AE%AE%E0%AE%BF&page=1",
+    "ConnectTimeout https://www.ezhunaonline.com/wp-json/wp/v2/posts?per_page=100&_embed=author&search=%E0%AE%AA%E0%AE%BF%E0%AE%B0%E0%AE%BE%E0%AE%AE%E0%AE%BF&page=1",
+    "ConnectTimeout https://www.ezhunaonline.com/wp-json/wp/v2/posts?per_page=100&_embed=author&search=%E0%AE%AA%E0%AE%BF%E0%AE%B0%E0%AE%BE%E0%AE%AE%E0%AE%BF&page=1",
+    "ConnectTimeout https://www.ezhunaonline.com/wp-json/wp/v2/posts?per_page=100&_embed=author&search=%E0%AE%85%E0%AE%95%E0%AE%B4%E0%AF%8D%E0%AE%B5%E0%AE%BE%E0%AE%AF%E0%AF%8D%E0%A",
+    "ConnectTimeout https://www.ezhunaonline.com/wp-json/wp/v2/posts?per_page=100&_embed=author&search=%E0%AE%85%E0%AE%95%E0%AE%B4%E0%AF%8D%E0%AE%B5%E0%AE%BE%E0%AE%AF%E0%AF%8D%E0%A",
+    "ConnectTimeout https://www.ezhunaonline.com/wp-json/wp/v2/posts?per_page=100&_embed=author&search=%E0%AE%85%E0%AE%95%E0%AE%B4%E0%AF%8D%E0%AE%B5%E0%AE%BE%E0%AE%AF%E0%AF%8D%E0%A"
   ]
 }
