@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "backfill": false,
   "sources": {
     "news": {
@@ -7,7 +7,7 @@
       "added": 0
     },
     "web": {
-      "found": 1,
+      "found": 2,
       "added": 0
     },
     "ddg": {
@@ -15,7 +15,7 @@
       "added": 0
     },
     "wikipedia": {
-      "found": 47,
+      "found": 48,
       "added": 0
     },
     "ezhuna": {
@@ -27,8 +27,8 @@
       "added": 0
     },
     "openalex": {
-      "found": 119,
-      "added": 0
+      "found": 121,
+      "added": 1
     },
     "crossref": {
       "found": 7,
@@ -36,22 +36,22 @@
     }
   },
   "stats": {
-    "bing_raw": 129,
+    "bing_raw": 141,
     "bing_sample": [
-      "இலங்கை தமிழ் கல்வெட்டு -> Yahoo | https://www.yahoo.com/",
-      "யாழ்ப்பாணம் தொல்லியல் -> 2011 Mazda3 6-speed manual, grinding noise | Mazda 3 Forum | https://www.mazda3revolution.com/threads/2011-mazda3-6-speed-manual-gr",
-      "இலங்கை நடுகல் -> Starbucks Coffee Company | https://www.starbucks.com/",
-      "இலங்கை பாறை ஓவியம் -> Microsoft – AI, Cloud, Productivity, Computing, Gaming & Apps | https://www.microsoft.com/en-us",
-      "ஈழம் தொல்லியல் பிராமி -> Cara memulihkan Akun Google atau Gmail Anda | https://support.google.com/accounts/answer/7682439?hl=id",
-      "Sri Lanka Tamil inscription -> Gmail - Email from Google | https://mail.google.com/mail",
-      "Sri Lanka Tamil Brahmi -> Tell Me a Story (TV series) - Wikipedia | https://en.wikipedia.org/wiki/Tell_Me_a_Story_(TV_series)",
+      "இலங்கை தமிழ் கல்வெட்டு -> Prague - Wikipedia | https://en.wikipedia.org/wiki/Prague",
+      "யாழ்ப்பாணம் தொல்லியல் -> Seattle to Las Vegas Vacation Packages from $338 - Priceline.com | https://www.priceline.com/package-deals/en-us/SEA/LAS/package-deals-fr",
+      "இலங்கை நடுகல் -> Seattle, WA Events, Calendar & Tickets | Eventbrite | https://www.eventbrite.com/d/wa--seattle/events/",
+      "இலங்கை பாறை ஓவியம் -> Driving Weather Route Planner — Hour-by-Hour Forecast Along Your Drive | https://www.weathernavigation.app/route-planner",
+      "ஈழம் தொல்லியல் பிராமி -> Microsoft - Official Home Page | https://www.microsoft.com/en-us/",
+      "Sri Lanka Tamil inscription -> SRI | https://www.sri.com/",
+      "Sri Lanka Tamil Brahmi -> SRI | https://www.sri.com/",
       "Jaffna archaeology -> Jaffna - Wikipedia | https://en.m.wikipedia.org/wiki/Jaffna",
-      "Vanni archaeology Tamil -> Wordle — The New York Times | https://www.nytimes.com/games/wordle/index.html",
-      "Trincomalee Tamil inscription -> FAQ: Where can I download Microsoft Office for free? | https://libanswers.snhu.edu/faq/141185",
-      "Sri Lanka hero stone -> Any way to get Mol not mad at me? : r/BaldursGate3 - Reddit | https://www.reddit.com/r/BaldursGate3/comments/1ckviwf/any_way_to_get_",
-      "Sri Lanka rock art cave painting -> X Hero Juicy Rush | Revolution Brewing | BeerAdvocate | https://www.beeradvocate.com/beer/profile/29160/720223/"
+      "Vanni archaeology Tamil -> Microsoft – AI, Cloud, Productivity, Computing, Gaming & Apps | https://www.microsoft.com/en-us",
+      "Trincomalee Tamil inscription -> What is 2 plus 5? — Solved with Steps | calculator.name | https://calculator.name/what-is-2-plus-5",
+      "Sri Lanka hero stone -> SRI | https://www.sri.com/",
+      "Sri Lanka rock art cave painting -> SRI | https://www.sri.com/"
     ],
-    "openalex_raw": 779
+    "openalex_raw": 780
   },
   "errors": [
     "ddg 202 இலங்கை தமிழ் கல்வெட்டு",
