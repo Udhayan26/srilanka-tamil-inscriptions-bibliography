@@ -1,5 +1,5 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "backfill": false,
   "sources": {
     "news": {
@@ -7,7 +7,7 @@
       "added": 0
     },
     "web": {
-      "found": 2,
+      "found": 0,
       "added": 0
     },
     "ddg": {
@@ -15,7 +15,7 @@
       "added": 0
     },
     "wikipedia": {
-      "found": 48,
+      "found": 45,
       "added": 0
     },
     "ezhuna": {
@@ -28,7 +28,7 @@
     },
     "openalex": {
       "found": 121,
-      "added": 1
+      "added": 0
     },
     "crossref": {
       "found": 7,
@@ -36,18 +36,18 @@
     }
   },
   "stats": {
-    "bing_raw": 141,
+    "bing_raw": 137,
     "bing_sample": [
-      "இலங்கை தமிழ் கல்வெட்டு -> Prague - Wikipedia | https://en.wikipedia.org/wiki/Prague",
-      "யாழ்ப்பாணம் தொல்லியல் -> Seattle to Las Vegas Vacation Packages from $338 - Priceline.com | https://www.priceline.com/package-deals/en-us/SEA/LAS/package-deals-fr",
-      "இலங்கை நடுகல் -> Seattle, WA Events, Calendar & Tickets | Eventbrite | https://www.eventbrite.com/d/wa--seattle/events/",
-      "இலங்கை பாறை ஓவியம் -> Driving Weather Route Planner — Hour-by-Hour Forecast Along Your Drive | https://www.weathernavigation.app/route-planner",
-      "ஈழம் தொல்லியல் பிராமி -> Microsoft - Official Home Page | https://www.microsoft.com/en-us/",
+      "இலங்கை தமிழ் கல்வெட்டு -> Watch Rascal Does Not Dream Series - Crunchyroll | https://www.crunchyroll.com/series/GYW4MG9G6/rascal-does-not-dream-ser",
+      "யாழ்ப்பாணம் தொல்லியல் -> Instagram - Official Site | https://www.instagram.com/",
+      "இலங்கை நடுகல் -> Newest Questions - Stack Overflow | https://stackoverflow.com/",
+      "இலங்கை பாறை ஓவியம் -> Study Fetch | https://www.studyfetch.com/",
+      "ஈழம் தொல்லியல் பிராமி -> Stormont Vail Health Rehabilitation Hospital | https://encompasshealth.com/locations/topeka-rehab",
       "Sri Lanka Tamil inscription -> SRI | https://www.sri.com/",
       "Sri Lanka Tamil Brahmi -> SRI | https://www.sri.com/",
-      "Jaffna archaeology -> Jaffna - Wikipedia | https://en.m.wikipedia.org/wiki/Jaffna",
+      "Jaffna archaeology -> الأفلام – هنتاي عربي | https://arabichentai.com/movies/",
       "Vanni archaeology Tamil -> Microsoft – AI, Cloud, Productivity, Computing, Gaming & Apps | https://www.microsoft.com/en-us",
-      "Trincomalee Tamil inscription -> What is 2 plus 5? — Solved with Steps | calculator.name | https://calculator.name/what-is-2-plus-5",
+      "Trincomalee Tamil inscription -> World Places Map Directory - VYMaps | https://vymaps.com/",
       "Sri Lanka hero stone -> SRI | https://www.sri.com/",
       "Sri Lanka rock art cave painting -> SRI | https://www.sri.com/"
     ],
